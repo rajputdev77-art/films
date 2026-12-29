@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 3D films by Dev Rajput</title>
+<meta name="description" content="Four short 3D films by Dev Rajput: oranges on a hill, a van and a puddle, a paper music box and a planet's rings. I make films like these for brands.">
+<meta property="og:title" content="Short 3D films by Dev Rajput">
+<meta property="og:description" content="Oranges on a hill, a van and a puddle, a paper music box and a planet's rings.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rajputdev77-art.github.io/films/">
+<meta property="og:image" content="https://rajputdev77-art.github.io/films/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600&family=Oswald:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;color:#f3ede6;font:17px/1.55 Hind,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Oswald,"Arial Narrow",Impact,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,4vw,52px)}
+p{margin:14px 0 0;max-width:32em}
+:focus-visible{outline:3px solid #ff8a1f;outline-offset:3px}
+video{display:block;width:100%;background:#000}
+.in{max-width:1144px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.top{padding-block:clamp(28px,4vw,48px) clamp(20px,3vw,32px)}
+.wide video{aspect-ratio:16/9;max-height:86vh;object-fit:contain}
+.wide .in{padding-block:clamp(24px,3vw,40px) clamp(48px,6vw,80px)}
+.b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(46vw,76vh));align-items:center;gap:clamp(24px,5vw,80px);padding-left:max(clamp(18px,4vw,48px),calc((100vw - 1048px)/2))}
+.b video{aspect-ratio:4/5}
+.r{grid-template-columns:minmax(0,min(46vw,76vh)) minmax(0,1fr);padding:0 max(clamp(18px,4vw,48px),calc((100vw - 1048px)/2)) 0 0}
+.r video{order:-1}
+.van{background:#e0a37c;color:#2a1a16}
+.trike{background:#1c3b2d;color:#fbeedd}
+.box{background:#d9b77c;color:#241a10}
+a{color:inherit;text-underline-offset:3px;font-weight:600}
+.ask{background:#f3b07a;color:#2b1620}.ask .in{padding-block:clamp(48px,7vw,96px)}.ask p{font-size:20px}
+footer{padding-block:32px 48px;font-size:15px}footer p{max-width:60em;margin:0}
+@media(max-width:620px){.b,.r{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0}.b video{order:-1}.b div{padding:24px 18px 48px}}
+</style>
+</head>
+<body>
+<main>
+<section class="wide">
+<div class="in top"><h1>Short films, all made in 3D</h1><p>I'm Dev Rajput, in Delhi. I make films like these for brands, with your product in them. Play them with the sound on.</p></div>
+<video controls playsinline preload="none" poster="rings.jpg" src="rings.mp4" aria-label="A flight down through the rings of a planet"></video>
+<div class="in"><h2>Through the rings</h2><p>10 seconds. The camera drops through a planet's rings, from a flat sheet of ice to single tumbling rocks and out below.</p></div>
+</section>
+<section class="b van"><div><h2>The van and the puddle</h2><p>7 seconds. A dented courier van hits a deep puddle at sunset, and the splash slows down. The amount of spray comes from the wheel's speed and the depth of the water.</p></div><video controls playsinline preload="none" poster="van.jpg" src="van.mp4" aria-label="A courier van hits a deep puddle at sunset"></video></section>
+<section class="b r trike"><div><h2>Oranges, downhill</h2><p>8 seconds. A cargo trike carries 60 oranges down a cobbled street and loses three of them in the corner. Nobody moved them by hand; the computer works out how they fall.</p><p><a href="https://rajputdev77-art.github.io/oranges/">Put your name on the wall in this film</a></p></div><video controls playsinline preload="none" poster="trike.jpg" src="trike.mp4" aria-label="A cargo trike loses oranges in a corner"></video></section>
+<section class="b box"><div><h2>The paper music box</h2><p>16 seconds. A strip of paper with holes plays a tune, and the notes draw a flower on the sheet behind. The teeth snap in time with the music.</p></div><video controls playsinline preload="none" poster="musicbox.jpg" src="musicbox.mp4" aria-label="A paper strip music box plays while a flower is drawn"></video></section>
+<section class="ask"><div class="in"><h2>Want one with your product in it?</h2><p>Send me a message on Instagram, <a href="https://www.instagram.com/rajputdev77/">@rajputdev77</a>, and tell me what you sell. I'll send back an idea, one still picture and a fixed price. Nothing starts until you say yes.</p></div></section>
+</main>
+<footer class="in"><p>These are my own samples, not work for clients. I made them as 3D animation in code, with AI help. The names on walls and vans are invented. The sounds are real recordings, free to use, most of them from the USC Optical Sound Effects Library.</p></footer>
+<script>
+{
+// Only one film plays at a time.
+const all=[...document.querySelectorAll('video')];
+all.forEach(v=>v.onplay=()=>all.forEach(o=>o!==v&&o.pause()));
+}
+</script>
+</body>
+</html>
